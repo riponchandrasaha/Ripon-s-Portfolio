@@ -4,7 +4,7 @@ const cssLogo = '/tech_logo/css.png';
 const sassLogo = '/tech_logo/sass.png';
 const javascriptLogo = '/tech_logo/javascript.png';
 const reactjsLogo = '/tech_logo/reactjs.png';
-/* const angularLogo = '/tech_logo/angular.png'; */
+const TsLogo = '/tech_logo/ts-logo.png';
 const reduxLogo = '/tech_logo/redux.png';
 const nextjsLogo = '/tech_logo/nextjs.png';
 const tailwindcssLogo = '/tech_logo/tailwindcss.png';
@@ -95,7 +95,7 @@ export const SkillsInfo = [
       { name: 'Python', logo: pythonLogo },
       /* { name: 'C-Sharp', logo: csharpLogo }, */
       { name: 'JavaScript', logo: javascriptLogo },
-     /*  { name: 'TypeScript', logo: typescriptLogo }, */
+      { name: 'TypeScript', logo: typescriptLogo },
     ],
   },
   {

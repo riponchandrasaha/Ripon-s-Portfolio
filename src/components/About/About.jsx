@@ -22,11 +22,11 @@ const About = () => {
           {/* Name */}
           <h2 className="flex gap-2 text-2xl sm:text-5xl md:text-2xl font-bold text-purple-700 mb-4 leading-tight
                justify-center sm:justify-start text-center sm:text-left">
-  Ripon Chandra Saha
-  <div className="text-blue-700">
-    <VscVerifiedFilled />
-  </div>
-</h2>
+            Ripon Chandra Saha
+            <div className="text-blue-700">
+              <VscVerifiedFilled />
+            </div>
+          </h2>
 
 
           {/* Skills Heading with Typing Effect */}
@@ -57,7 +57,7 @@ const About = () => {
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/1vjJT9xVrJe-Q0SAIGCN7F6v1EbhIGqe8/view"
+            href="https://drive.google.com/file/d/14j73eIOvw0Q8FTlky4YNOX9ecJe9hGHa/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="btn rounded-lg  bg-gradient-to-r from-blue-500 to-purple-600 cursor-pointer"
@@ -104,7 +104,7 @@ const About = () => {
         >
           <img className=' mt-5 rounded-lg' src="/profile3.jpg" alt="" />
           <h3 className='text-purple-700 text-2xl text-center flex justify-center p-4 gap-2 font-semibold'>
-            <GiGraduateCap /> Convocation 2025
+            <GiGraduateCap /> 24'th Convocation 2025
           </h3>
 
         </Tilt>

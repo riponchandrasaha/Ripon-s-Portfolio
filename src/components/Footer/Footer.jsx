@@ -29,9 +29,9 @@ const Footer = () => {
             <button
               key={index}
               onClick={() => handleScroll(item.id)}
-              className="hover:text-purple-500 text-sm sm:text-base my-1"
+              className="hover:text-purple-500 text-sm sm:text-base my-1 shine-effect relative inline-block px-3 py-1"
             >
-              {item.name}
+              <span>{item.name}</span>
             </button>
           ))}
         </nav>
@@ -54,9 +54,9 @@ const Footer = () => {
               href={item.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xl hover:text-purple-500 transition-transform transform hover:scale-110"
+              className="text-xl hover:text-purple-500 transition-transform transform hover:scale-110 shine-effect relative inline-block p-3 rounded-full hover:bg-purple-500/20"
             >
-              {item.icon}
+              <span className="relative z-10">{item.icon}</span>
             </a>
           ))}
         </div>
