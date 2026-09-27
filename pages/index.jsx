@@ -1,7 +1,7 @@
 import Navbar from "../src/components/Navbar/Navbar";
 import About from "../src/components/About/About";
 import Skills from "../src/components/Skills/Skills";
-/* import Experience from "../src/components/Experience/Experience"; */
+import Experience from "../src/components/Experience/Experience";
 import Work from "../src/components/Work/Work";
 import Education from "../src/components/Education/Education";
 import Contact from "../src/components/Contact/Contact";
@@ -21,7 +21,7 @@ const Home = () => {
         <Navbar />
         <About />
         <Skills />
-       {/*  <Experience /> */}
+       <Experience />
         <Work />
         <Education />
 

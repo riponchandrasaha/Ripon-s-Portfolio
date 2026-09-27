@@ -35,12 +35,12 @@ const About = () => {
             <ReactTypingEffect
               text={[
                 'Software Engineer',
-                'Fullstack Developer',
+                ' Data Analyst',
 
 
-                'Coder',
+
               ]}
-              speed={100}
+              speed={8}
               eraseSpeed={50}
               typingDelay={500}
               eraseDelay={2000}
@@ -52,12 +52,11 @@ const About = () => {
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
 
-            I am a passionate full-stack web developer with strong foundational knowledge in building modern and responsive web applications.
-            Proficient in the MERN stack (MongoDB, Express.js, React, Node.js), I have completed several full-stack projects that demonstrate my ability to develop both client-side and server-side applications. I’m eager to contribute to real-world development teams and grow as a software engineer by solving meaningful problems with clean, efficient code.
+            I am a passionate Data Analyst with hands-on experience in Python, SQL, Excel, and Power BI. I specialize in data analysis, visualization, and extracting actionable insights from data. With a background in Full-Stack Development, I aim to solve real-world problems through data-driven solutions and continuously grow in Data Analytics and Business Intelligence.
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/14j73eIOvw0Q8FTlky4YNOX9ecJe9hGHa/view?usp=drive_link"
+            href="https://drive.google.com/drive/folders/1CiF6qtS6nlr_aYRWGvKcc19_kQWToQij?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="btn rounded-lg  bg-gradient-to-r from-blue-500 to-purple-600 cursor-pointer"

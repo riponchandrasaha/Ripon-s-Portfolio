@@ -100,7 +100,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "F:\\Backup\\Ripon-s-Portfolio",
+    "outputFileTracingRoot": "G:\\Ripon-s-Portfolio",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -291,11 +291,11 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.js",
     "turbopack": {
-      "root": "F:\\Backup\\Ripon-s-Portfolio"
+      "root": "G:\\Ripon-s-Portfolio"
     },
     "distDirRoot": "dist"
   },
-  "appDir": "F:\\Backup\\Ripon-s-Portfolio",
+  "appDir": "G:\\Ripon-s-Portfolio",
   "relativeAppDir": "",
   "files": [
     ".next\\routes-manifest.json",

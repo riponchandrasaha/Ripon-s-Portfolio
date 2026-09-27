@@ -35,6 +35,65 @@
 
 html {
   scroll-behavior: smooth;
+  cursor: none;
+}
+
+body {
+  cursor: none;
+}
+
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 9999px;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  will-change: transform, opacity, width, height;
+  transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1), height 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.custom-cursor-dot {
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 8px rgba(134, 239, 172, 0.8);
+  opacity: 1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+}
+
+.custom-cursor-ring {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid rgba(74, 222, 128, 0.85);
+  background: rgba(74, 222, 128, 0.015);
+  box-shadow: 0 0 10px rgba(74, 222, 128, 0.08);
+  opacity: 0.8;
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1), height 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease;
+}
+
+.custom-cursor-ring.cursor-hover {
+  width: 30px;
+  height: 30px;
+  border-color: rgba(134, 239, 172, 1);
+  background: rgba(74, 222, 128, 0.03);
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.2), 0 0 22px rgba(74, 222, 128, 0.14), 0 0 40px rgba(74, 222, 128, 0.08);
+  opacity: 1;
+  filter: drop-shadow(0 0 10px rgba(74, 222, 128, 0.18));
+  transform: translate(-50%, -50%) scale(1.1);
 }
 
 /* Global cursor styles for better UX */
@@ -44,6 +103,17 @@ button, a, [role="button"], input[type="submit"], input[type="button"] {
 
 input[type="text"], input[type="email"], input[type="password"], textarea {
   cursor: text;
+}
+
+@media (pointer: coarse) {
+  html,
+  body {
+    cursor: auto;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
 }
 
 @layer utilities {
